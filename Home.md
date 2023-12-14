@@ -5,3 +5,4 @@ Refer to the following links for documentation:
 
 - [Installation](Installation)
 - [Usage](Usage)
+- [Troubleshoot](Troubleshoot)
