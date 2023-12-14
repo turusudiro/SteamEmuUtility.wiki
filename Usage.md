@@ -1,1 +1,24 @@
-Usage
+# Using GreenLuma
+## Enable Feature in Game Library
+
+1. Right-click on the game library and ensure it's from the Steam library plugin.
+2. Navigate to Steam Emu Utility > Enable GreenLuma, and choose your desired option.
+3. Click Play on the selected game.
+
+# Using Goldberg
+## Setup Your Steam Web API Key (Required to Generate Achievements)
+
+1. Get your Steam Web API Key by clicking [here](https://steamcommunity.com/dev/apikey).
+2. Enter your key in Steam WEB API Key Goldberg Settings and click Save.
+
+## Enable Feature in Game Library
+### This action will uncheck _Include library integration play action_ option on the game action
+
+1. Right-click on the game library and ensure it's from the Steam library plugin.
+2. Navigate to Steam Emu Utility > Enable Goldberg.
+3. Click Play on the selected game.
+
+## Disable Feature in Game Library
+### Always use Steam Emu Utility > Disable Goldberg
+
+This will enable the _Include library integration play action_ option on the game action.
