@@ -1,5 +1,5 @@
 # Purpose of this Plugin
-If you're using GreenLuma for games you don't own, you likely have Cloud Save but miss Achievements and LAN Emulation. On the other hand, Goldberg provides Achievements and LAN Emulation, but lacks Cloud Save. This plugin serves as your solution, making things easier when using Goldberg Emu alongside Cloud Save.
+If you're using GreenLuma for games you don't own, you likely have Cloud Save but miss Achievements notification with Achievement Watcher and LAN Emulation. On the other hand, Goldberg provides Achievements notification with Achievement Watcher and LAN Emulation, but lacks Cloud Save. This plugin serves as your solution, making things easier when using Goldberg Emu alongside Cloud Save.
 
 # How It Works
 ## Using Cloud Save With Goldberg
