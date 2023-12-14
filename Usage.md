@@ -12,22 +12,26 @@
 2. Enter your key in Steam WEB API Key Goldberg Settings and click Save.
 
 ## Enable Feature in Game Library
-### This action will uncheck _Include library integration play action_ option on the game action
+**This action will uncheck _Include library integration play action_ option on the game action**
 
 1. Right-click on the game library and ensure it's from the Steam library plugin.
 2. Navigate to Steam Emu Utility > Enable Goldberg.
 3. Click Play on the selected game.
 
 ## Disable Feature in Game Library
-### Always use Steam Emu Utility > Disable Goldberg
+**Always use Steam Emu Utility > Disable Goldberg**
 
 This will enable the _Include library integration play action_ option on the game action.
 # Using Goldberg with GreenLuma
-## For Using Goldberg with Cloudsave (Not all games are supported)
-### Enable Options
+## Using Goldberg with Cloudsave (Not all games are supported)
+**MAKE SURE YOUR GOLDBERG STEAMID MATCHES THE STEAMID YOU WANT TO SYNC CLOUD SAVE.**
+<br><br>
+If you already have save progress in the Goldberg appdata folder with a different SteamID that you want to sync, do not use these options unless you want to overwrite your save and start from the beginning.
+
+**Enable Options**
 1. Open Playnite and click the gamepad icon (top-left) or press F9.
 2. Navigate to Extensions Settings > Generic > Steam Emu Utility > Goldberg Settings.
 3. Check the option **Create symbolic link on Goldberg appdata folder**.
 
-### Optional: If You Want to Sync the Save After Playing the Game
+**Optional: If You Want to Sync the Save After Playing the Game**
 4. Check the option **Open Steam and unlock with the last stopped game after exit.**
