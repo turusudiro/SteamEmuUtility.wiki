@@ -22,3 +22,12 @@
 ### Always use Steam Emu Utility > Disable Goldberg
 
 This will enable the _Include library integration play action_ option on the game action.
+# Using Goldberg with GreenLuma
+## For Using Goldberg with Cloudsave (Not all games are supported)
+### Enable Options
+1. Open Playnite and click the gamepad icon (top-left) or press F9.
+2. Navigate to Extensions Settings > Generic > Steam Emu Utility > Goldberg Settings.
+3. Check the option **Create symbolic link on Goldberg appdata folder**.
+
+### Optional: If You Want to Sync the Save After Playing the Game
+4. Check the option **Open Steam and unlock with the last stopped game after exit.**
