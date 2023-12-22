@@ -1,3 +1,11 @@
+# Setup Your Steam Web API Key
+
+1. Get your Steam Web API Key by clicking [here](https://steamcommunity.com/dev/apikey).
+2. Enter your key in Addon settings > General Settings > Steam WEB API Key and click Save.
+
+
+**Note:** Obtaining a Steam Web API Key is optional. It is primarily used for generating Goldberg Achievements or improving DLC accuracy.
+
 # Using GreenLuma
 ## Enable Feature in Game Library
 
@@ -6,11 +14,6 @@
 3. Click Play on the selected game.
 
 # Using Goldberg
-## Setup Your Steam Web API Key (Required to Generate Achievements)
-
-1. Get your Steam Web API Key by clicking [here](https://steamcommunity.com/dev/apikey).
-2. Enter your key in Steam WEB API Key Goldberg Settings and click Save.
-
 ## Enable Feature in Game Library
 **This action will uncheck _Include library integration play action_ option on the game action**
 
