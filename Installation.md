@@ -16,3 +16,6 @@
 2. Open Playnite and click the gamepad icon (top-left) or press F9.
 3. Navigate to Extensions Settings > Generic > Steam Emu Utility > Goldberg Settings.
 4. Click "Import." If it requests a password, enter it.
+<br>
+
+Continue to the [Usage](https://github.com/turusudiro/SteamEmuUtility/wiki/Usage) page for Usage details.
