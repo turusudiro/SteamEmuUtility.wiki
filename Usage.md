@@ -37,4 +37,6 @@ If you already have save progress in the Goldberg appdata folder with a differen
 3. Check the option **Create symbolic link on Goldberg appdata folder**.
 
 **Optional: If You Want to Sync the Save After Playing the Game**
+
+
 4. Check the option **Open Steam and unlock with the last stopped game after exit.**
