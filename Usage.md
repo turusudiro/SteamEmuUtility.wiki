@@ -26,17 +26,26 @@
 
 This will enable the _Include library integration play action_ option on the game action.
 # Using Goldberg with GreenLuma
-## Using Goldberg with Cloudsave (Not all games are supported)
+## Using Goldberg with Cloud Save (Not all games are supported)
 **MAKE SURE YOUR GOLDBERG STEAMID MATCHES THE STEAMID YOU WANT TO SYNC CLOUD SAVE.**
 <br><br>
 If you already have save progress in the Goldberg appdata folder with a different SteamID that you want to sync, do not use these options unless you want to overwrite your save and start from the beginning.
 
 **Enable Options**
-1. Open Playnite and click the gamepad icon (top-left) or press F9.
-2. Navigate to Extensions Settings > Generic > Steam Emu Utility > Goldberg Settings.
-3. Check the option **Create symbolic link on Goldberg appdata folder**.
+
+1. Right-click on the game library and ensure it's from the Steam library plugin.
+2. Navigate to Steam Emu Utility > Open Goldberg config generator for _**Count**_ Games.
+3. In the right pane you will see some options, on Game section check **Enable Cloud Saving**.
+
+**Note: This will add symbolic link from Goldberg Saves folder into Steam userdata.**
+
+**If the checkbox is greyed out**
+
+- Make sure there are already save file in Steam userdata folder.
+- SteamID must be match from Steam Account you want to sync with the Goldberg Emu one.
+- Some games like [TEKKEN 7](https://steamdb.info/app/389730/ufs/), [UNCHARTED™: Legacy of Thieves Collection](https://steamdb.info/app/1659420/ufs/), [ONE PIECE: PIRATE WARRIORS 4](https://steamdb.info/app/1089090/ufs/) have different structure folder save, so they are not saved in userdata. In this case if you want sync to the cloud, just match your SteamID and create a save file with GreenLuma.
 
 **Optional: If You Want to Sync the Save After Playing the Game**
 
 
-4. Check the option **Open Steam and unlock with the last stopped game after exit.**
+4. Check the option in Addons settings on Goldberg Settings tab **Open Steam and unlock with the last stopped game after exit.**
