@@ -3,8 +3,30 @@
 1. Get your Steam Web API Key by clicking [here](https://steamcommunity.com/dev/apikey).
 2. Enter your key in Addon settings > General Settings > Steam WEB API Key and click Save.
 
-
 **Note:** Obtaining a Steam Web API Key is optional. It is primarily used for generating Goldberg Achievements or improving DLC accuracy.
+# Using ACF Generator
+1. **Open the ACF Generator**  
+   - Go to the **Extensions** menu (top left corner).  
+   - Click the **Playnite icon** > **Extensions** > **Steam Emu Utility** > **Open ACF Generator**.  
+
+2. **Find and Fill in the App ID**  
+   - If you already know the **App ID**, enter it in the **App ID** section.  
+   - If you don’t know the **App ID**, click the **Search** button and find it by name.  
+
+3. **Generate the ACF File**  
+   - Click the **Apply** button (bottom right corner).  
+   - Wait a moment for the process to complete.  
+
+4. **Move Game Content**  
+   - Click the **Open** button next
+   - Go to `Common` folder inside the opened folder.  
+   - Move your **game folder** into this folder.  
+   - Rename the **game folder** to match the **Install Dir** name.  
+
+5. **Refresh and Check Status**  
+   - Click the **Refresh (↻) icon**.  
+   - Check if the status says **Ready**.  
+   - If not, go through the steps again to make sure nothing was missed.  
 
 # Using GreenLuma
 ## Enable Feature in Game Library
